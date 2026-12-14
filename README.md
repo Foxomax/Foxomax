@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Foxomax</h1>
-<h3 align="center">I love the open source and low level programming</h3>
+<h3 align="center">I love open source and low level programming</h3>
 
 ```
 ; Commodore 64 (MOS 6510, 6502 compatible)
